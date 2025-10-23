@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="judul-utama">📝 TO DO LIST</h1>
+
+    <div class="main-content">
+      <!-- BAGIAN KIRI -->
+      <div class="left-panel">
+        <h2>📋 Daftar List</h2>
+        <div class="add-list">
+          <input type="text" id="listName" placeholder="Nama List...">
+          <button id="addListBtn">+</button>
+        </div>
+        <ul id="lists"></ul>
+      </div>
+
+      <!-- BAGIAN KANAN -->
+      <div class="right-panel">
+        <h2 id="listTitle">Pilih List Untuk Melihat Tugas</h2>
+        <div class="add-task">
+          <input type="text" id="taskInput" placeholder="Tambahkan tugas baru...">
+          <button id="addTaskBtn">Tambah</button>
+        </div>
+        <ul id="tasks"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

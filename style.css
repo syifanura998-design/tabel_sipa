@@ -1,0 +1,152 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #fc6bda, #a3b8ff);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.judul-utama {
+  text-align: center;
+  padding: 20px;
+  background: #fc6bda;
+  color: white;
+  font-size: 28px;
+  margin: 0;
+}
+
+.main-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.left-panel {
+  width: 35%;
+  background: #f5f7fb;
+  padding: 20px;
+  border-right: 2px solid #eee;
+}
+
+.right-panel {
+  width: 65%;
+  padding: 20px;
+}
+
+.left-panel h2,
+.right-panel h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.add-list,
+.add-task {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+button {
+  margin-left: 10px;
+  background: #fc6bda;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #fc6bda;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #e8f0ff;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li:hover {
+  background: #d1e3ff;
+}
+
+.task-text.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.edit-btn {
+  background: #f0ad4e;
+}
+
+.delete-btn {
+  background: #ff4d4d;
+}
+
+.check-btn {
+  background: #28a745;
+}
+
+button.edit-btn:hover {
+  background: #d48d21;
+}
+
+button.check-btn:hover {
+  background: #1f7e33;
+}
+
+button.delete-btn:hover {
+  background: #d93636;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #fc6bda, #dfe4f4);
+  margin: 0;
+  padding: 0;
+
+  display: flex;             /* flexbox aktif */
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  min-height: 100vh;         /* tinggi layar penuh */
+}
+
+.container {
+  max-width: 1200px;
+  width: 90%;                /* tetap responsif tanpa mengecilkan terlalu drastis */
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
